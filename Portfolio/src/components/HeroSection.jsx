@@ -25,7 +25,7 @@ export default function HeroSection(){
         </article>
 
 
-        <a href="/Jacob Hellgren_CV_ENG.pdf" download="Jacob Hellgren_CV_ENG.pdf" className='resume-dwnld'>Download my resume</a>
+        <a href="/Jacob%20Hellgren%20CV%20ENG.pdf" download="Jacob Hellgren CV ENG.pdf" className='resume-dwnld'>Download my resume</a>
 
       </article>
 
